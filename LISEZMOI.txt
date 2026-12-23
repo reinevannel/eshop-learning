@@ -10,8 +10,6 @@ Lancer en local
   npm.cmd run dev
 
 Le site écoute sur http://localhost:8080.
-Sans DATABASE_URL, la base est un Postgres local (PGLite) et les
-fichiers migrations/*.sql s'appliquent tout seuls au démarrage.
 
 Avec un Postgres :
   DATABASE_URL=postgres://... npm run dev
