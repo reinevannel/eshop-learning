@@ -1,0 +1,25 @@
+Double Univers — Apprentissage de la création d'un e-commerce
+==============================================================
+
+Boutique artisanale (épicerie + friandises chien) et configurateur
+de coffrets. Le socle de prévisualisation Grok a été retiré :
+pas de connexion, pas de PWA Grok, pas de connecteurs.
+
+Lancer en local
+  npm.cmd install
+  npm.cmd run dev
+
+Le site écoute sur http://localhost:8080.
+Sans DATABASE_URL, la base est un Postgres local (PGLite) et les
+fichiers migrations/*.sql s'appliquent tout seuls au démarrage.
+
+Avec un Postgres :
+  DATABASE_URL=postgres://... npm run dev
+
+Ce qui reste
+  src/routes          pages
+  src/lib/boutique    catalogue, panier, lots, colisage
+  src/lib/coffrets    coffrets, fournées, abonnements
+  src/lib/db.ts       base de données
+  migrations          schéma SQL
+  public/photos       visuels
